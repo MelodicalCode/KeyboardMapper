@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/KeyForge.Config/KeyForge.Config.csproj" />
+    <Project Path="src/KeyForge.Core/KeyForge.Core.csproj" />
+    <Project Path="src/KeyForge.Linux/KeyForge.Linux.csproj" />
+    <Project Path="src/KeyForge.Mapping/KeyForge.Mapping.csproj" />
+    <Project Path="src/KeyForge.Service/KeyForge.Service.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/KeyForge.Tests/KeyForge.Tests.csproj" />
+  </Folder>
+</Solution>

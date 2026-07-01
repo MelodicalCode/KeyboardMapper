@@ -1,0 +1,9 @@
+# KeyForge – .gitignore
+**/bin/
+**/obj/
+*.user
+.DS_Store
+.vs/
+.vscode/
+*.swp
+publish/

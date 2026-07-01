@@ -1,0 +1,17 @@
+[Unit]
+Description=KeyForge USB Keyboard Adapter
+After=network.target
+
+[Service]
+Type=notify
+ExecStart=/usr/local/bin/KeyForge.Service
+WorkingDirectory=/etc/keyforge
+Restart=always
+RestartSec=3
+# Run as root for /dev/hidraw* and /dev/hidg* access
+# Or add user to 'input' group and set udev rules instead
+User=root
+Environment=DOTNET_ROOT=/usr/lib/dotnet
+
+[Install]
+WantedBy=multi-user.target

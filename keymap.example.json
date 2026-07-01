@@ -1,0 +1,38 @@
+{
+  // KeyForge keymap configuration
+  // Keys are USB HID usage codes in hex or named enum values from KeyCode.cs
+  "ProfileName": "Default",
+
+  // Simple key-to-key remaps
+  // "from": "to"
+  "Remaps": {
+    "0x39": "0x01",   // CapsLock  → Left Ctrl  (0x01 = LeftCtrl modifier, but use modifier-only if needed)
+    "CapsLock": "LeftCtrl"
+  },
+
+  // Macros: triggered by a single key press
+  "Macros": {
+    "CtrlAltDel": {
+      "TriggerKey": "F12",
+      "Steps": [
+        { "Key": "0x4C", "Modifiers": "0x05", "DelayMs": 0 }
+      ]
+    },
+    "HelloWorld": {
+      "TriggerKey": "F11",
+      "Steps": [
+        { "Key": "H",  "Modifiers": "0x02" },
+        { "Key": "E",  "Modifiers": "0x00" },
+        { "Key": "L",  "Modifiers": "0x00" },
+        { "Key": "L",  "Modifiers": "0x00" },
+        { "Key": "O",  "Modifiers": "0x00" },
+        { "Key": "Space", "Modifiers": "0x00" },
+        { "Key": "W",  "Modifiers": "0x02" },
+        { "Key": "O",  "Modifiers": "0x00" },
+        { "Key": "R",  "Modifiers": "0x00" },
+        { "Key": "L",  "Modifiers": "0x00" },
+        { "Key": "D",  "Modifiers": "0x00" }
+      ]
+    }
+  }
+}
